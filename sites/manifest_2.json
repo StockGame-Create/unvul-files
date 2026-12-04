@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T08:34:27+00:00",
+  "updated_at": "2026-12-04T08:07:58+00:00",
   "files": [
     {
       "message_id": 24931,
@@ -5129,11 +5129,11 @@
       "subject": null,
       "sha256": "fcf8509fc420015006b9c992cade6911ab97ffba42818ac174278b87a9190e83",
       "schema_version": 1,
-      "status": "partial",
+      "status": "done",
       "data": "ai/26599.json",
-      "updated_at": "2026-12-03T08:34:27+00:00",
+      "updated_at": "2026-12-04T08:03:00+00:00",
       "pages_total": 88,
-      "pages_done": 68,
+      "pages_done": 88,
       "failed_pages": [
         33,
         34,
@@ -5168,10 +5168,56 @@
       ],
       "model": "gemini-3.6-flash",
       "problem_count": 6,
-      "solution_count": 170,
-      "matched_count": 36,
+      "solution_count": 292,
+      "matched_count": 72,
       "with_answer": 6,
       "with_explanation": 6
+    },
+    {
+      "message_id": 26597,
+      "filename": "[2027][포텐셜][1회].pdf",
+      "title": "[2027][포텐셜][1회]",
+      "year": null,
+      "instructor": null,
+      "subject": null,
+      "sha256": "be16a40bd063e15b401c5da49f42043ababe22b29ad8313d61cce79fe13bf329",
+      "schema_version": 1,
+      "status": "done",
+      "data": "ai/26597.json",
+      "updated_at": "2026-12-04T08:04:29+00:00",
+      "pages_total": 12,
+      "pages_done": 12,
+      "failed_pages": [],
+      "model": "gemini-3.6-flash",
+      "problem_count": 10,
+      "solution_count": 10,
+      "matched_count": 10,
+      "with_answer": 10,
+      "with_explanation": 10
+    },
+    {
+      "message_id": 26596,
+      "filename": "본 교재.pdf",
+      "title": "본 교재",
+      "year": null,
+      "instructor": null,
+      "subject": null,
+      "sha256": "3345c25e2468831f71993affeb6e11dcf73c4f1a8e322c20a3b451984050a1ac",
+      "schema_version": 1,
+      "status": "partial",
+      "data": "ai/26596.json",
+      "updated_at": "2026-12-04T08:07:58+00:00",
+      "pages_total": 57,
+      "pages_done": 36,
+      "failed_pages": [
+        3
+      ],
+      "model": "gemini-3.6-flash",
+      "problem_count": 33,
+      "solution_count": 0,
+      "matched_count": 0,
+      "with_answer": 0,
+      "with_explanation": 0
     }
   ]
 }
