@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T02:16:11+00:00",
+  "updated_at": "2026-12-08T19:22:49+00:00",
   "files": [
     {
       "message_id": 24931,
@@ -5360,18 +5360,69 @@
       "subject": null,
       "sha256": "5f69b758421bdb38fce5f5fb94e9d32a19c4732a4f178b357272762a6d677987",
       "schema_version": 1,
-      "status": "partial",
+      "status": "done",
       "data": "ai/26582.json",
-      "updated_at": "2026-12-08T02:16:11+00:00",
+      "updated_at": "2026-12-08T19:14:41+00:00",
       "pages_total": 38,
-      "pages_done": 24,
-      "failed_pages": [],
+      "pages_done": 38,
+      "failed_pages": [
+        30
+      ],
       "model": "gemini-3.6-flash",
       "problem_count": 56,
-      "solution_count": 12,
-      "matched_count": 12,
-      "with_answer": 12,
-      "with_explanation": 12
+      "solution_count": 53,
+      "matched_count": 31,
+      "with_answer": 31,
+      "with_explanation": 30
+    },
+    {
+      "message_id": 26578,
+      "filename": "리허설 1회.pdf",
+      "title": "리허설 1회",
+      "year": null,
+      "instructor": null,
+      "subject": null,
+      "sha256": "c87d5810fb8114dc9ac7d69262784731dd0af8952afcc51adced3b9dd2d21e28",
+      "schema_version": 1,
+      "status": "done",
+      "data": "ai/26578.json",
+      "updated_at": "2026-12-08T19:21:17+00:00",
+      "pages_total": 6,
+      "pages_done": 6,
+      "failed_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "model": "gemini-3.6-flash",
+      "problem_count": 3,
+      "solution_count": 0,
+      "matched_count": 0,
+      "with_answer": 0,
+      "with_explanation": 0
+    },
+    {
+      "message_id": 26577,
+      "filename": "리허설 2회.pdf",
+      "title": "리허설 2회",
+      "year": null,
+      "instructor": null,
+      "subject": null,
+      "sha256": "df46b5afdad805582da6024e77e1ac65e3a5d0b45cb8990e8bcb8564f6bf8395",
+      "schema_version": 1,
+      "status": "partial",
+      "data": "ai/26577.json",
+      "updated_at": "2026-12-08T19:22:49+00:00",
+      "pages_total": 6,
+      "pages_done": 4,
+      "failed_pages": [],
+      "model": "gemini-3.6-flash",
+      "problem_count": 7,
+      "solution_count": 0,
+      "matched_count": 0,
+      "with_answer": 0,
+      "with_explanation": 0
     }
   ]
 }
