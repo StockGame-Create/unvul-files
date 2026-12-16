@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T09:28:03+00:00",
+  "updated_at": "2026-12-16T21:19:11+00:00",
   "files": [
     {
       "message_id": 24931,
@@ -5979,18 +5979,18 @@
       "schema_version": 1,
       "status": "partial",
       "data": "ai/26533.json",
-      "updated_at": "2026-12-16T09:28:03+00:00",
+      "updated_at": "2026-12-16T21:19:11+00:00",
       "pages_total": 68,
-      "pages_done": 36,
+      "pages_done": 56,
       "failed_pages": [
         17
       ],
       "model": "gemini-3.6-flash",
-      "problem_count": 29,
-      "solution_count": 49,
-      "matched_count": 43,
-      "with_answer": 25,
-      "with_explanation": 20
+      "problem_count": 49,
+      "solution_count": 89,
+      "matched_count": 61,
+      "with_answer": 37,
+      "with_explanation": 29
     }
   ]
 }
