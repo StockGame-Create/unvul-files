@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T21:26:30+00:00",
+  "updated_at": "2026-12-20T05:23:48+00:00",
   "files": [
     {
       "message_id": 24931,
@@ -6487,18 +6487,40 @@
       "subject": null,
       "sha256": "b96c2f7dc6cbe30f24e4f3eb0bc29df7e382426dd55b97221db2d6457f9d2ccc",
       "schema_version": 1,
-      "status": "partial",
+      "status": "done",
       "data": "ai/26496.json",
-      "updated_at": "2026-12-19T21:26:30+00:00",
+      "updated_at": "2026-12-20T05:10:08+00:00",
       "pages_total": 15,
-      "pages_done": 12,
+      "pages_done": 15,
+      "failed_pages": [],
+      "model": "gemini-3.8-flash",
+      "problem_count": 60,
+      "solution_count": 60,
+      "matched_count": 20,
+      "with_answer": 20,
+      "with_explanation": 15
+    },
+    {
+      "message_id": 26495,
+      "filename": "이동준t_26,27학년도_평가원_변별문항_261110_120556.pdf",
+      "title": "이동준t_26,27학년도_평가원_변별문항_261110_120556",
+      "year": null,
+      "instructor": null,
+      "subject": null,
+      "sha256": "4b19df08be89c696b412f5f31bf31eddff00a5384c5825bb5e6f3dd04a04ff88",
+      "schema_version": 1,
+      "status": "partial",
+      "data": "ai/26495.json",
+      "updated_at": "2026-12-20T05:23:48+00:00",
+      "pages_total": 24,
+      "pages_done": 20,
       "failed_pages": [],
       "model": "gemini-3.6-flash",
-      "problem_count": 60,
-      "solution_count": 0,
-      "matched_count": 0,
-      "with_answer": 0,
-      "with_explanation": 0
+      "problem_count": 20,
+      "solution_count": 30,
+      "matched_count": 30,
+      "with_answer": 20,
+      "with_explanation": 5
     }
   ]
 }
