@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T23:40:50+00:00",
+  "updated_at": "2026-12-29T07:17:14+00:00",
   "files": [
     {
       "message_id": 24931,
@@ -6941,10 +6941,15 @@
       "schema_version": 1,
       "status": "partial",
       "data": "ai/26470.json",
-      "updated_at": "2026-12-28T23:40:50+00:00",
+      "updated_at": "2026-12-29T07:17:14+00:00",
       "pages_total": 39,
-      "pages_done": 16,
-      "failed_pages": [],
+      "pages_done": 20,
+      "failed_pages": [
+        17,
+        18,
+        19,
+        20
+      ],
       "model": "gemini-3.6-flash",
       "problem_count": 38,
       "solution_count": 0,
