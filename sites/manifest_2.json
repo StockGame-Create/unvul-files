@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T20:41:16+00:00",
+  "updated_at": "2026-12-30T06:50:02+00:00",
   "files": [
     {
       "message_id": 24931,
@@ -7120,18 +7120,40 @@
       "subject": null,
       "sha256": "5887827a37cbcb5a38caff0568d1a38a64496341af98649c04280acd26dc8f96",
       "schema_version": 1,
-      "status": "partial",
+      "status": "done",
       "data": "ai/26456.json",
-      "updated_at": "2026-12-29T20:41:16+00:00",
+      "updated_at": "2026-12-30T06:39:34+00:00",
       "pages_total": 12,
-      "pages_done": 8,
+      "pages_done": 12,
       "failed_pages": [],
-      "model": "gemini-3.6-flash",
-      "problem_count": 22,
+      "model": "gemini-3.8-flash",
+      "problem_count": 30,
       "solution_count": 0,
       "matched_count": 0,
       "with_answer": 0,
       "with_explanation": 0
+    },
+    {
+      "message_id": 26455,
+      "filename": "고급대수_교과서.pdf",
+      "title": "애들아 안녕~ 고급대수 교과서 보낼게! 전북 교육청에서 만든거야. 너네 내년 새교육과정에 수1이 대수로 바뀌는거 알지? \"고급\"대수 이거 공부하면 수능에 나오는 수1 킬러 문제 완벽대비 가능하니까 나한테 고마워해라 ㅋ",
+      "year": null,
+      "instructor": null,
+      "subject": null,
+      "sha256": "e41c4b97495c1a2ef15abeb9f1f2693f7401680fb26cbb4d6078f4745d021a37",
+      "schema_version": 1,
+      "status": "partial",
+      "data": "ai/26455.json",
+      "updated_at": "2026-12-30T06:50:02+00:00",
+      "pages_total": 176,
+      "pages_done": 32,
+      "failed_pages": [],
+      "model": "gemini-3.6-flash",
+      "problem_count": 48,
+      "solution_count": 13,
+      "matched_count": 10,
+      "with_answer": 7,
+      "with_explanation": 7
     }
   ]
 }
