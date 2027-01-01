@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T07:06:41+00:00",
+  "updated_at": "2027-01-01T20:40:40+00:00",
   "files": [
     {
       "message_id": 24931,
@@ -7153,11 +7153,11 @@
       "subject": null,
       "sha256": "5d9687f0f6e5425e2b9d929335c7e53d809b208f2a1d879b66415c9c0ea18e10",
       "schema_version": 1,
-      "status": "partial",
+      "status": "done",
       "data": "ai/26449.json",
-      "updated_at": "2027-01-01T07:06:41+00:00",
+      "updated_at": "2027-01-01T20:05:48+00:00",
       "pages_total": 166,
-      "pages_done": 144,
+      "pages_done": 166,
       "failed_pages": [
         17,
         18,
@@ -7172,12 +7172,34 @@
         39,
         40
       ],
-      "model": "gemini-3.7-flash",
+      "model": "gemini-3.8-flash",
       "problem_count": 92,
-      "solution_count": 172,
-      "matched_count": 148,
+      "solution_count": 205,
+      "matched_count": 181,
       "with_answer": 92,
-      "with_explanation": 47
+      "with_explanation": 80
+    },
+    {
+      "message_id": 26448,
+      "filename": "스피드러너_파이널3_해설.pdf",
+      "title": "스피드러너_파이널3_해설",
+      "year": null,
+      "instructor": null,
+      "subject": null,
+      "sha256": "0bb0e4ed8bf96bfb199dc21872d7adb351ba98657719ba75d8632809bff154b7",
+      "schema_version": 1,
+      "status": "partial",
+      "data": "ai/26448.json",
+      "updated_at": "2027-01-01T20:40:40+00:00",
+      "pages_total": 116,
+      "pages_done": 96,
+      "failed_pages": [],
+      "model": "gemini-3.6-flash",
+      "problem_count": 35,
+      "solution_count": 220,
+      "matched_count": 39,
+      "with_answer": 23,
+      "with_explanation": 3
     }
   ]
 }
