@@ -379,6 +379,20 @@
       "sha256": "3f6935a2fd81d6f796bc1073c2ab31c560427336d1d6a197fa370640686454b2"
     },
     {
+      "message_id": 461,
+      "filename": "REAL공감영단어.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/461_REAL.pdf",
+      "size_bytes": 654484016,
+      "telegram_date": "2026-12-30T11:34:49+00:00",
+      "title": "영어 REAL 공감영단어",
+      "year": "2028",
+      "instructor": "이명학",
+      "subject": "영어",
+      "thumbnail": "thumbnails/461.png",
+      "sha256": "2a97f4ac5fe8c6bfb57b6996132bd7dc9787545f5760c80c1917bf0171976c98"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
