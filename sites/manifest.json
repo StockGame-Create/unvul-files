@@ -253,6 +253,20 @@
       "sha256": "34358a822d1d541dbe47e15afd190d188628fa1a3bf5c116bbff9006bff58697"
     },
     {
+      "message_id": 477,
+      "filename": "J-B 문제편.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/477_J-B.pdf",
+      "size_bytes": 182627378,
+      "telegram_date": "2027-01-01T09:44:21+00:00",
+      "title": "과학 2028 통합과학 J&B 개념완성",
+      "year": "2028",
+      "instructor": "J&B (정훈구&백호)",
+      "subject": "과학",
+      "thumbnail": "thumbnails/477.png",
+      "sha256": "99f813acf70a5b7c7d1ecab6f9949735f5bb1b44865a747f9769fff1d5e2e004"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
