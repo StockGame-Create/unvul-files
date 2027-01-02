@@ -1331,6 +1331,20 @@
       "sha256": "98be76f3a0c4acfee9ba8aa9b225a2b12bd299cdc4f90e064742db7423f2cd6e"
     },
     {
+      "message_id": 365,
+      "filename": "J&B 실전 800제 (1).pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/365_J.B.800.1.pdf",
+      "size_bytes": 170105752,
+      "telegram_date": "2026-12-25T12:52:02+00:00",
+      "title": "과학 J&B 실전 800제",
+      "year": "2028",
+      "instructor": "J&B (정훈구&백호)",
+      "subject": "과학",
+      "thumbnail": "thumbnails/365.png",
+      "sha256": "92dbca7c76155cf20025e82cc4da4e620f00aaf4280d17048d7b06b8506e2e43"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
