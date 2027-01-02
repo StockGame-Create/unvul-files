@@ -743,6 +743,20 @@
       "sha256": "3f0f71675cccaf562644dff8d46be728b15940c6eeb54e4c3193ad01d1f24a41"
     },
     {
+      "message_id": 427,
+      "filename": "22개정 완자물리학.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/427_22.pdf",
+      "size_bytes": 230169487,
+      "telegram_date": "2026-12-27T06:29:57+00:00",
+      "title": "과학 22개정 완자 물리학",
+      "year": null,
+      "instructor": null,
+      "subject": "과학",
+      "thumbnail": "thumbnails/427.png",
+      "sha256": "05e44991903509ae104aa6f16a1670c38ceae5aa33eb2c57a9fffe248cec0fe5"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
