@@ -1009,6 +1009,20 @@
       "sha256": "b450b5cc3472b9e91caea4f6741e37dd1511c77a985a7601eab878c75394e028"
     },
     {
+      "message_id": 393,
+      "filename": "22개정완자_고등화학반응의세계26_정답친해_261215_160355.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/393_22._.26_._261215_160355.pdf",
+      "size_bytes": 7373752,
+      "telegram_date": "2026-12-26T01:14:09+00:00",
+      "title": "과학 완자 화학 반응의 세계, 행성 우주 과학, 생물의 유전",
+      "year": "2028",
+      "instructor": null,
+      "subject": "과학",
+      "thumbnail": "thumbnails/393.png",
+      "sha256": "b12b60272aafd34c783521c80a6d8be1d9dd5a003f48087ac9fee8ae9f76fba9"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
