@@ -2381,6 +2381,20 @@
       "sha256": "bce7f93d1d926adbe2629ae4cb9a12f63091fa588dadbab403d19639d8900088"
     },
     {
+      "message_id": 290,
+      "filename": "EBS_올림포스_유형편_확률과_통계_22개정_해설.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/290_EBS_._._._._22._.pdf",
+      "size_bytes": 4677475,
+      "telegram_date": "2026-12-24T12:29:54+00:00",
+      "title": "수학 올림포스 유형편 확률과 통계",
+      "year": "2028",
+      "instructor": null,
+      "subject": "수학",
+      "thumbnail": "thumbnails/290.png",
+      "sha256": "850b7fd6d455dc0376b6cc3a7f527b6654475680b84a83dc3e900bf1e289296e"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
