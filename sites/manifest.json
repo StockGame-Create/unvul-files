@@ -1429,6 +1429,20 @@
       "sha256": "8a180bdf6c2b16f84378a8e29a47ac0569b518a28fab73d192e01e47b45a7fb2"
     },
     {
+      "message_id": 350,
+      "filename": "자이스토리_화법과언어.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/350_._.pdf",
+      "size_bytes": 193009752,
+      "telegram_date": "2026-12-25T03:58:45+00:00",
+      "title": "국어 자이스토리 화법과 언어",
+      "year": "2028",
+      "instructor": null,
+      "subject": "국어",
+      "thumbnail": "thumbnails/350.png",
+      "sha256": "d9fd52f7979c87ed01c99d3eea2701619475b86a46d13498b6881bdcfd997416"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
