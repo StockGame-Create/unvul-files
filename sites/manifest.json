@@ -239,6 +239,20 @@
       "sha256": "966881c7e60f948b43c69e0e8090b929cf4b0f91025a725ad5fe8239aaa3823a"
     },
     {
+      "message_id": 510,
+      "filename": "상상 2028-리마스터링 1.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/510_.2028-.1.pdf",
+      "size_bytes": 4688465,
+      "telegram_date": "2027-01-02T13:01:39+00:00",
+      "title": "국어 상상 리마스터링 모의고사 1,2회",
+      "year": "2028",
+      "instructor": null,
+      "subject": "국어",
+      "thumbnail": "thumbnails/510.png",
+      "sha256": "c71d212918438ae578eecdff901358e5702c71241dfad8ed6606e5461e548e56"
+    },
+    {
       "message_id": 503,
       "filename": "2028_뉴런_대수_빠른_정답.pdf",
       "stored_as": null,
