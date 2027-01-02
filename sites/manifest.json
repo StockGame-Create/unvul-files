@@ -1079,6 +1079,20 @@
       "sha256": "49ea22249bbc9fc8c01785a3b2f69a62ade6c2c735e7bbe784194775029114b1"
     },
     {
+      "message_id": 385,
+      "filename": "EBS_올림포스_유형편_대수2022_개정_정답과해설.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/385_EBS_._._.2022_._.pdf",
+      "size_bytes": 3775133,
+      "telegram_date": "2026-12-26T01:14:01+00:00",
+      "title": "수학 올림포스 대수 유형편",
+      "year": "2028",
+      "instructor": null,
+      "subject": "수학",
+      "thumbnail": "thumbnails/385.png",
+      "sha256": "72ee726df2e6d936a4eb28a5f441776304ab6ad68431bef2dc67f1e7dc72bf05"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
