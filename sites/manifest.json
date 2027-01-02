@@ -15,6 +15,20 @@
       "sha256": "d811113159045834d469be758560c69c6869e55572c037a1bb3f49fe5229c8a1"
     },
     {
+      "message_id": 528,
+      "filename": "Word Master 하이퍼 2000_본책 1.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/528_Word.Master.2000_.1.pdf",
+      "size_bytes": 16764539,
+      "telegram_date": "2027-01-02T13:01:58+00:00",
+      "title": "영어 워드마스터 하이퍼 2000",
+      "year": "2028",
+      "instructor": null,
+      "subject": "영어",
+      "thumbnail": "thumbnails/528.png",
+      "sha256": "3461a11454e2677944185eb5ff64f4c23cb4660d1a4f6a80007c89b6f3f0d190"
+    },
+    {
       "message_id": 503,
       "filename": "2028_뉴런_대수_빠른_정답.pdf",
       "stored_as": null,
