@@ -925,6 +925,20 @@
       "sha256": "24e60060f9af966c748e26cb75c790e3c299c4af766109586221dd278902263a"
     },
     {
+      "message_id": 400,
+      "filename": "(22개정)수능완자 고등통합사회1_본책(학생용).pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/400_.22.1_.pdf",
+      "size_bytes": 64186302,
+      "telegram_date": "2026-12-26T09:09:09+00:00",
+      "title": "사회 수능 완자 고등 통합사회1",
+      "year": "2028",
+      "instructor": null,
+      "subject": "사회",
+      "thumbnail": "thumbnails/400.png",
+      "sha256": "48654fb9062438c685a2784d6b6e06862f6f19f846f6cea5bb5ea8d949793ff6"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
