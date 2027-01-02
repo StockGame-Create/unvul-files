@@ -2521,6 +2521,20 @@
       "sha256": "77dde32cb255bd4da510f075bd873a6d7bffa425d5df365246e260328de8913d"
     },
     {
+      "message_id": 276,
+      "filename": "2028_장풍_BIULD_UP_모의고사_15회정답_및_해설_1.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/276_2028_._BIULD_UP_._15._._._1.pdf",
+      "size_bytes": 38806806,
+      "telegram_date": "2026-12-23T12:48:18+00:00",
+      "title": "과학 수능대비 BIULD UP 모의고사",
+      "year": "2028",
+      "instructor": "장풍",
+      "subject": "과학",
+      "thumbnail": "thumbnails/276.png",
+      "sha256": "6157f7c2076dadd90e91cbad9e1e2b28a864d76f28c3d00cf08b9363fabcb174"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
