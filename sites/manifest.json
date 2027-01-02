@@ -813,6 +813,20 @@
       "sha256": "5fb2b82890770c91b9933f645e83edc494daa0d8c82bbdf00c294fc7baf58e3a"
     },
     {
+      "message_id": 416,
+      "filename": "22개정 시발점 확률과 통계 워크북.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/416_22.pdf",
+      "size_bytes": 128975623,
+      "telegram_date": "2026-12-26T10:51:11+00:00",
+      "title": "수학 시발점 확률과 통계 워크북",
+      "year": "2028",
+      "instructor": "현우진",
+      "subject": "수학",
+      "thumbnail": "thumbnails/416.png",
+      "sha256": "6486a791ce7365cff1d296c275bb882beacc64a169a77f2b020f03fa8b5e282e"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
