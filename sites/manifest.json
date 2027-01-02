@@ -1765,6 +1765,20 @@
       "sha256": "d9fd52f7979c87ed01c99d3eea2701619475b86a46d13498b6881bdcfd997416"
     },
     {
+      "message_id": 348,
+      "filename": "2028 마더텅 수능기출문제집 통합과학 문제편.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/348_2028.pdf",
+      "size_bytes": 172222271,
+      "telegram_date": "2026-12-25T03:58:30+00:00",
+      "title": "과학 마더텅 수능기출문제집 통합과학",
+      "year": "2028",
+      "instructor": null,
+      "subject": "과학",
+      "thumbnail": "thumbnails/348.png",
+      "sha256": "bcce7fb49a70e18a700259b34cf6a23cc7e764943e21b2218181367cbc513fa0"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
