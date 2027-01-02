@@ -267,6 +267,20 @@
       "sha256": "9404c727a40bd8aa0a49de3eb99f0b5de2e6595869f8f84145c03b47e2abfb2e"
     },
     {
+      "message_id": 508,
+      "filename": "본바탕_언어300제 2028.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/508_._.300.2028.pdf",
+      "size_bytes": 26011496,
+      "telegram_date": "2027-01-02T13:01:38+00:00",
+      "title": "국어 본바탕 언어 300제",
+      "year": "2028",
+      "instructor": null,
+      "subject": "국어",
+      "thumbnail": "thumbnails/508.png",
+      "sha256": "2d8218fe1e33d31f3bb26d517324d1081dfe184b6e09bd8c272379700befe144"
+    },
+    {
       "message_id": 503,
       "filename": "2028_뉴런_대수_빠른_정답.pdf",
       "stored_as": null,
