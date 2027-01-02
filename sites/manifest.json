@@ -1163,6 +1163,20 @@
       "sha256": "6c3ec2ed208fe3f92c2731d4acead9079036c53830f6026aed896642e4d31962"
     },
     {
+      "message_id": 378,
+      "filename": "너기출 For2028 리믹스 모의고사 1회.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/378_.For2028.1.pdf",
+      "size_bytes": 3840999,
+      "telegram_date": "2026-12-25T13:57:42+00:00",
+      "title": "수학 너기출 For 2028 리믹스 모의고사 1~5회",
+      "year": "2028",
+      "instructor": null,
+      "subject": "수학",
+      "thumbnail": "thumbnails/378.png",
+      "sha256": "b48c76431926a289b2eb76dad5a11d66b68f12268cf35751dbc58732f4081c9a"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
