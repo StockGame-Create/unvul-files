@@ -225,6 +225,20 @@
       "sha256": "f55d7672f69b8612a9e2e123a817f0778d5e1edc30f724315ca7d3e350acc41e"
     },
     {
+      "message_id": 482,
+      "filename": "매월승리_1호_해설편(스캔본).pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/482_._1._.pdf",
+      "size_bytes": 188907681,
+      "telegram_date": "2027-01-01T12:58:50+00:00",
+      "title": "국어 매월승리 1호",
+      "year": "2028",
+      "instructor": "김승리",
+      "subject": "국어",
+      "thumbnail": "thumbnails/482.png",
+      "sha256": "d3d343d6ccb0407453819909a12d21ef40bad93911f70ee30aa2d79c6e99c9fc"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
