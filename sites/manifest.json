@@ -2241,6 +2241,20 @@
       "sha256": "06906ff14d8aa39c313d1b004707545091409a0210c517aa25d3d6de39e8c0b7"
     },
     {
+      "message_id": 302,
+      "filename": "쎈 답 미적분1.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/302_.1.pdf",
+      "size_bytes": 24564026,
+      "telegram_date": "2026-12-24T12:52:13+00:00",
+      "title": "수학 쎈 미적분1",
+      "year": "2028",
+      "instructor": null,
+      "subject": "수학",
+      "thumbnail": "thumbnails/302.png",
+      "sha256": "a192f6fbdebd0e1d51aca2016cbc135a36d016bd17024a7c23554c5bb3321026"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
