@@ -71,6 +71,20 @@
       "sha256": "d0c447c5de32a19d230f63caab56381a5ec0c182cbb613691a9ad4984613d54d"
     },
     {
+      "message_id": 497,
+      "filename": "모멘텀(Team_Momentum)_모의고사_1회_정답과해설.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/497_.Team_Momentum._._1._.pdf",
+      "size_bytes": 187647,
+      "telegram_date": "2027-01-02T02:41:17+00:00",
+      "title": "과학 모멘텀(Team Momentum) 모의고사 1회",
+      "year": "2028",
+      "instructor": null,
+      "subject": "과학",
+      "thumbnail": "thumbnails/497.png",
+      "sha256": "d6a72dd5dd714951f61ca36f5c6851c3a1f33eeb48b52bfcd96b763aa1f761b9"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
