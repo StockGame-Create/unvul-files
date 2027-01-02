@@ -309,6 +309,20 @@
       "sha256": "84e3ee9273810e609be837bf5475c752143bebac30de369030bac85999e7c4fa"
     },
     {
+      "message_id": 505,
+      "filename": "바탕 2028-특별판1.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/505_.2028-.1.pdf",
+      "size_bytes": 5628304,
+      "telegram_date": "2027-01-02T13:01:37+00:00",
+      "title": "국어 바탕 특별판 1회 모의고사",
+      "year": "2028",
+      "instructor": null,
+      "subject": "국어",
+      "thumbnail": "thumbnails/505.png",
+      "sha256": "9bf9cca4df280bba57019ab99becbb20598e74e675a3a5115d4ba71f86e19506"
+    },
+    {
       "message_id": 503,
       "filename": "2028_뉴런_대수_빠른_정답.pdf",
       "stored_as": null,
