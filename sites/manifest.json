@@ -155,6 +155,20 @@
       "sha256": "68a57438e0c979354b47f58966535925353a28d5e9d21a9e4238f4f94711c111"
     },
     {
+      "message_id": 487,
+      "filename": "EBS_2028학년도_수능_스타트_통합사회2022개정_정답과해설.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/487_EBS_2028._._._.2022._.pdf",
+      "size_bytes": 2777034,
+      "telegram_date": "2027-01-01T12:58:51+00:00",
+      "title": "사회 수능 스타트 통합사회",
+      "year": "2028",
+      "instructor": null,
+      "subject": "사회",
+      "thumbnail": "thumbnails/487.png",
+      "sha256": "9d3dc15520b691f9d664679904ce309e7365baf9c701b6332f4834f864bd84ce"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
