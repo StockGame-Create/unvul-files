@@ -715,6 +715,20 @@
       "sha256": "f706dcd32e38d2533806c21fbe92784f70def8952e29419785c97b3eeac27b86"
     },
     {
+      "message_id": 430,
+      "filename": "화언올인원.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/430_.pdf",
+      "size_bytes": 364205550,
+      "telegram_date": "2026-12-27T06:48:01+00:00",
+      "title": "국어 화법과 언어 올인원",
+      "year": "2028",
+      "instructor": "전형태",
+      "subject": "국어",
+      "thumbnail": "thumbnails/430.png",
+      "sha256": "0dd90e68f7046ad53472d739843893325b39642bc5deadc87c7e347f7a1ca695"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
