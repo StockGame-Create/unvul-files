@@ -1947,6 +1947,20 @@
       "sha256": "480cc1b326003209f825286d4e0f7cabceff88c1b7701bcc5afa962576eb5e64"
     },
     {
+      "message_id": 333,
+      "filename": "수능수학킥_대수.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/333_._.pdf",
+      "size_bytes": 4099577,
+      "telegram_date": "2026-12-24T15:14:13+00:00",
+      "title": "수학 수능 수학 킥 대수, 미적분1",
+      "year": "2028",
+      "instructor": "김기현",
+      "subject": "수학",
+      "thumbnail": "thumbnails/333.png",
+      "sha256": "b204585a291a0863ef2beeaf874434de0033ce079e2d78846565d5277d5b1e63"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
