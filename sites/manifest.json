@@ -169,6 +169,20 @@
       "sha256": "c9a0b41a648045a61fa038ba7355e6bd08299f0f1eaa423a361cfb651ba1d094"
     },
     {
+      "message_id": 516,
+      "filename": "이원준 하루리트 Lv1.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/516_.Lv1.pdf",
+      "size_bytes": 539739736,
+      "telegram_date": "2027-01-02T13:01:47+00:00",
+      "title": "국어 언어이해 HARU LEET(하루리트) 레벨1",
+      "year": "2028",
+      "instructor": "이원준",
+      "subject": "국어",
+      "thumbnail": "thumbnails/516.png",
+      "sha256": "4cfc7df1173c158abe5b3d66d0c6eb52d26bbefdb49379df4a534dbd5f99aaf4"
+    },
+    {
       "message_id": 503,
       "filename": "2028_뉴런_대수_빠른_정답.pdf",
       "stored_as": null,
