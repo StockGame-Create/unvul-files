@@ -1205,6 +1205,20 @@
       "sha256": "5b32f558f0aeb98bd918ba8e4175e27658a40c928ca39f45fe8c296a089335a4"
     },
     {
+      "message_id": 375,
+      "filename": "너기출 For 2028 대수-빠른 정답.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/375_.For.2028.-.pdf",
+      "size_bytes": 165313,
+      "telegram_date": "2026-12-25T13:56:36+00:00",
+      "title": "수학 너기출 대수",
+      "year": "2028",
+      "instructor": null,
+      "subject": "수학",
+      "thumbnail": "thumbnails/375.png",
+      "sha256": "fdba7edda316ecf040e86e33a09b5c345eded13882d295e7675a43e4fb830c63"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
