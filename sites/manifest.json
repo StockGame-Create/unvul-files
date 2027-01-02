@@ -1891,6 +1891,20 @@
       "sha256": "c8173073906f9f9c936e473cd5d66893056ac04483b9be6d676264824784b04e"
     },
     {
+      "message_id": 337,
+      "filename": "수능ON_통합과학.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/337_.ON_.pdf",
+      "size_bytes": 85753351,
+      "telegram_date": "2026-12-24T15:14:15+00:00",
+      "title": "과학 수능ON 통합과학",
+      "year": "2028",
+      "instructor": null,
+      "subject": "과학",
+      "thumbnail": "thumbnails/337.png",
+      "sha256": "16f7055847448a5480a8f729f9192bdfb1723ab11d3c2849581e3ad9ecc13d05"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
