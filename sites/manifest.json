@@ -2199,6 +2199,20 @@
       "sha256": "633771529617210133d2f7f6a95d2bac3c791633225be5f2fd29eff8d4180356"
     },
     {
+      "message_id": 305,
+      "filename": "2022개정 완자 화학.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/305_2022.pdf",
+      "size_bytes": 50246254,
+      "telegram_date": "2026-12-24T12:58:09+00:00",
+      "title": "과학 완자 화학",
+      "year": "2028",
+      "instructor": null,
+      "subject": "과학",
+      "thumbnail": "thumbnails/305.png",
+      "sha256": "bc2b46695a4962feccb33a2fafbcfc9dfea66feb4553a1405f7911200c53488e"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
