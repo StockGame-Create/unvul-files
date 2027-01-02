@@ -2507,6 +2507,20 @@
       "sha256": "d7581516849680395c7241a4116d17cbce720d5e180add00e44a0ef9bed322d5"
     },
     {
+      "message_id": 277,
+      "filename": "TRI 대수.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/277_TRI.pdf",
+      "size_bytes": 12613382,
+      "telegram_date": "2026-12-23T12:51:34+00:00",
+      "title": "수학 Tri 대수, 미적분, 확률과 통계",
+      "year": "2028",
+      "instructor": "엄소연",
+      "subject": "수학",
+      "thumbnail": "thumbnails/277.png",
+      "sha256": "77dde32cb255bd4da510f075bd873a6d7bffa425d5df365246e260328de8913d"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
