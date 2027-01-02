@@ -1093,6 +1093,20 @@
       "sha256": "72ee726df2e6d936a4eb28a5f441776304ab6ad68431bef2dc67f1e7dc72bf05"
     },
     {
+      "message_id": 384,
+      "filename": "올림포스_대수_유형편.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/384_._._.pdf",
+      "size_bytes": 30205441,
+      "telegram_date": "2026-12-26T01:14:00+00:00",
+      "title": "수학 올림포스 대수 유형편",
+      "year": "2028",
+      "instructor": null,
+      "subject": "수학",
+      "thumbnail": "thumbnails/384.png",
+      "sha256": "ebdcb37872d255606fafd29b7824a6a1cbd363c54354e8a59cf15b3b7a8e6e9f"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
