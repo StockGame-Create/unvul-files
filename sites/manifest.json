@@ -141,6 +141,20 @@
       "sha256": "8f43c28af748f47ecd1fa9e5b3fa71d67810525de46f67abdb8d01ed74502b11"
     },
     {
+      "message_id": 490,
+      "filename": "김강민_리퀄라이저_1회.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/490_._._1.pdf",
+      "size_bytes": 14995839,
+      "telegram_date": "2027-01-01T12:58:51+00:00",
+      "title": "과학 김강민 Re:qualizer 모의고사 1회 (폰스캔)",
+      "year": "2028",
+      "instructor": "김강민",
+      "subject": "과학",
+      "thumbnail": "thumbnails/490.png",
+      "sha256": "68a57438e0c979354b47f58966535925353a28d5e9d21a9e4238f4f94711c111"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
