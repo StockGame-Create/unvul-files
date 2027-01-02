@@ -2185,6 +2185,20 @@
       "sha256": "45a07b539ac6ffab1f118cabc2595b3009b9c47d38542bdb62d6f3502f72ac52"
     },
     {
+      "message_id": 307,
+      "filename": "(22개정) 하이탑 화학.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/307_.22.pdf",
+      "size_bytes": 88080120,
+      "telegram_date": "2026-12-24T12:59:35+00:00",
+      "title": "과학 HIGH TOP 화학 2권",
+      "year": "2028",
+      "instructor": null,
+      "subject": "과학",
+      "thumbnail": "thumbnails/307.png",
+      "sha256": "633771529617210133d2f7f6a95d2bac3c791633225be5f2fd29eff8d4180356"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
