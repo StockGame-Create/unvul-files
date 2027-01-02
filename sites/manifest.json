@@ -799,6 +799,20 @@
       "sha256": "e5673a93523f128fb666a5b8105e75eddb692bb8f94409304e71f837ee4138dd"
     },
     {
+      "message_id": 420,
+      "filename": "accesscode1주차+인실모.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/420_accesscode1.%2B.pdf",
+      "size_bytes": 66376082,
+      "telegram_date": "2026-12-27T06:29:57+00:00",
+      "title": "과학 정석준 AccessCode 통합과학 1주차 / 인간실격모의고사B 1회",
+      "year": "2028",
+      "instructor": "정석준",
+      "subject": "과학",
+      "thumbnail": "thumbnails/420.png",
+      "sha256": "5fb2b82890770c91b9933f645e83edc494daa0d8c82bbdf00c294fc7baf58e3a"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
