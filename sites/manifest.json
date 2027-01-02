@@ -477,6 +477,20 @@
       "sha256": "bfe082696221b31d8e65e33a9de9926e76b774786115381ddf048349418e3a15"
     },
     {
+      "message_id": 452,
+      "filename": "뉴런(2028)_확통.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/452_.2028._.pdf",
+      "size_bytes": 11708023,
+      "telegram_date": "2026-12-28T15:51:12+00:00",
+      "title": "수학 뉴런 확률과 통계",
+      "year": "2028",
+      "instructor": "현우진",
+      "subject": "수학",
+      "thumbnail": "thumbnails/452.png",
+      "sha256": "e4a498cc11a91ac3eeaa1fee7989749ded99f43abaf3e91474b41e19fc2d9e67"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
