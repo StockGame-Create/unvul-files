@@ -57,6 +57,20 @@
       "sha256": "9e8cbcd8288d394a2d2c673d0a1bba3f427161fae2db7a4ceb3c2da52b81c916"
     },
     {
+      "message_id": 498,
+      "filename": "나진환T_1주차_22개정_통합과학_프린키피아_모멘텀_주간지.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/498_.T_1._22._._._._.pdf",
+      "size_bytes": 83813590,
+      "telegram_date": "2027-01-02T02:41:17+00:00",
+      "title": "과학 모멘텀 주간지 통합과학 1주차",
+      "year": "2028",
+      "instructor": "나진환",
+      "subject": "과학",
+      "thumbnail": "thumbnails/498.png",
+      "sha256": "d0c447c5de32a19d230f63caab56381a5ec0c182cbb613691a9ad4984613d54d"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
