@@ -309,6 +309,20 @@
       "sha256": "5368fe823586b08450117585aab0920acd878e882b985944f4abd1d284cd5fc3"
     },
     {
+      "message_id": 471,
+      "filename": "세젤쉬 대수 워크북 (1).pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/471_.1.pdf",
+      "size_bytes": 351802231,
+      "telegram_date": "2027-01-01T09:44:21+00:00",
+      "title": "수학 세젤쉬 대수 미적분1 본교재 / 워크북",
+      "year": "2028",
+      "instructor": "이미지",
+      "subject": "수학",
+      "thumbnail": "thumbnails/471.png",
+      "sha256": "78d9def78d1e086f432399d1270ec5c7bac445d2ad0be412d524fabd5c3b0bd5"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
