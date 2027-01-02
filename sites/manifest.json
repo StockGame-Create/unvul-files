@@ -281,6 +281,20 @@
       "sha256": "2d8218fe1e33d31f3bb26d517324d1081dfe184b6e09bd8c272379700befe144"
     },
     {
+      "message_id": 507,
+      "filename": "본바탕 2028-1.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/507_.2028-1.pdf",
+      "size_bytes": 72448334,
+      "telegram_date": "2027-01-02T13:01:38+00:00",
+      "title": "국어 본바탕 1권",
+      "year": "2028",
+      "instructor": null,
+      "subject": "국어",
+      "thumbnail": "thumbnails/507.png",
+      "sha256": "7b5940f9259480c1da9c8ac1587800900b79472c2f38b53a6e362ab62952bee2"
+    },
+    {
       "message_id": 503,
       "filename": "2028_뉴런_대수_빠른_정답.pdf",
       "stored_as": null,
