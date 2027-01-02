@@ -2633,6 +2633,20 @@
       "sha256": "91553f32e8c31e469c1232ac2984d1cf197d31f3cbcc7b81a328fb15640839f1"
     },
     {
+      "message_id": 261,
+      "filename": "시발점 노베 도형 (1).pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/261_.1.pdf",
+      "size_bytes": 49359633,
+      "telegram_date": "2026-12-23T12:17:29+00:00",
+      "title": "수학 시발점 NOBAE 도형",
+      "year": null,
+      "instructor": "현우진",
+      "subject": "수학",
+      "thumbnail": "thumbnails/261.png",
+      "sha256": "3d77486b77ccc8ea3b49338948ddc701d5fc29332bfced2e4fc1835157fdd27a"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
