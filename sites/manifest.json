@@ -183,6 +183,20 @@
       "sha256": "4807e3fb4bcca483e52937327fa849c5e005a00ddcd8c343c8035844503edb61"
     },
     {
+      "message_id": 485,
+      "filename": "저스트+복습테스트+미적분Ⅰ+1회.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/485_.%2B.%2B.%2B1.pdf",
+      "size_bytes": 685454,
+      "telegram_date": "2027-01-01T12:58:50+00:00",
+      "title": "수학 컴팩트 저스트 컴팩트 2호, 복습테스트 1회 미적분1",
+      "year": "2028",
+      "instructor": "이동준",
+      "subject": "수학",
+      "thumbnail": "thumbnails/485.png",
+      "sha256": "6a64af2a53e4adb9247cea50637a93c803b83cbd75bb6a71ff373a68540098f5"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
