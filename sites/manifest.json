@@ -995,6 +995,20 @@
       "sha256": "cc789604e3befdb67fe1579a2d50069eb9393966f1c38e58c01bc63227ec9433"
     },
     {
+      "message_id": 394,
+      "filename": "행성우주과학_본문_학생용_22개정_261220_033657_1.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/394_._._._22._261220_033657_1.pdf",
+      "size_bytes": 57146198,
+      "telegram_date": "2026-12-26T01:14:10+00:00",
+      "title": "과학 완자 화학 반응의 세계, 행성 우주 과학, 생물의 유전",
+      "year": "2028",
+      "instructor": null,
+      "subject": "과학",
+      "thumbnail": "thumbnails/394.png",
+      "sha256": "b450b5cc3472b9e91caea4f6741e37dd1511c77a985a7601eab878c75394e028"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
