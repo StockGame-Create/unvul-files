@@ -897,6 +897,20 @@
       "sha256": "e025308d24a3f3ab71fbd291f73dfc87845212ed1400e7c87b634c69676309ec"
     },
     {
+      "message_id": 403,
+      "filename": "2028+김현우T+정규반+01주차+프리뷰테스트+문제_1.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/403_2028%2B.T%2B.%2B01.%2B.%2B._1.pdf",
+      "size_bytes": 85639,
+      "telegram_date": "2026-12-26T09:09:10+00:00",
+      "title": "수학 김현우 정규 시즌1 1주차 Preview test",
+      "year": "2028",
+      "instructor": "김현우",
+      "subject": "수학",
+      "thumbnail": "thumbnails/403.png",
+      "sha256": "462e27dba708166ca02562e29bd963282e25d73bb3763581eb789e5d12bf1a27"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
