@@ -1975,6 +1975,20 @@
       "sha256": "f724f08732548dbfbbd4f4beff73eefb33e6dbf4b99db3ce4d64f432b7b311db"
     },
     {
+      "message_id": 331,
+      "filename": "2028_수능대비_기출리버스_확률과_통계_해설편_261212_101659_1.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/331_2028_._._._._._261212_101659_1.pdf",
+      "size_bytes": 23059636,
+      "telegram_date": "2026-12-24T15:13:56+00:00",
+      "title": "수학 기출리버스 확률과 통계 기출편 / 변형편",
+      "year": "2028",
+      "instructor": null,
+      "subject": "수학",
+      "thumbnail": "thumbnails/331.png",
+      "sha256": "bb0261c6b226792e97948c1bdd27aa7c9e6760ed6864f29ea9a824cd8d3db764"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
