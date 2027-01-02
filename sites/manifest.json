@@ -645,6 +645,20 @@
       "sha256": "5473aea659d9c32eda2584936b956445114ea82936580f431eca1d2515a6c6c4"
     },
     {
+      "message_id": 437,
+      "filename": "Unknown.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/437_Unknown.pdf",
+      "size_bytes": 4636315,
+      "telegram_date": "2026-12-28T12:53:31+00:00",
+      "title": "수학 최지욱T ARCH 필기노트1주차",
+      "year": "2028",
+      "instructor": "최지욱",
+      "subject": "수학",
+      "thumbnail": "thumbnails/437.png",
+      "sha256": "5e6bb3e02131a21de1b64a6900a57e8a46a193eadd8e7693bc7d1888e5f6a04f"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
