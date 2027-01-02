@@ -771,6 +771,20 @@
       "sha256": "0db1022073b7ad2d1d450107198c9f6ebf728dc93e93508e5f48482bfc27347a"
     },
     {
+      "message_id": 424,
+      "filename": "어삼쉬사.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/424_.pdf",
+      "size_bytes": 19596829,
+      "telegram_date": "2026-12-27T06:29:57+00:00",
+      "title": "수학 어삼쉬사 미적분1",
+      "year": "2028",
+      "instructor": null,
+      "subject": "수학",
+      "thumbnail": "thumbnails/424.png",
+      "sha256": "586c3bedd14d04801e8289aa3f3d21cd89c98d4dc195c5ec12ee2f8f3cab1650"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
