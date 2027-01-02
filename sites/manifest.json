@@ -533,6 +533,20 @@
       "sha256": "eac0b533ed804f9f191c2a0156793e71b9f58fbdb463be1a6ad4adf42cf79705"
     },
     {
+      "message_id": 448,
+      "filename": "file.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/448_file.pdf",
+      "size_bytes": 6592961,
+      "telegram_date": "2026-12-28T15:51:10+00:00",
+      "title": "수학 리사이트 플러스",
+      "year": "2028",
+      "instructor": "박종민",
+      "subject": "수학",
+      "thumbnail": "thumbnails/448.png",
+      "sha256": "4e44d6d484d5b8dfbd854c2cd44def2ae3972734819d4b3007acad5f6b188343"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
