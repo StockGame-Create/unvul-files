@@ -1387,6 +1387,20 @@
       "sha256": "0dd6ee5e4273c7bbc437ff963f6873389996a02a2eb3f9a2bff23536073bec0c"
     },
     {
+      "message_id": 359,
+      "filename": "02_1_E1_84_8C_E1_85_AE_E1_84_8E_E1_85_A1_E1_84_80_E1_85_AA_E1_84.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/359_02_1_E1_84_8C_E1_85_AE_E1_84_8E_E1_85_A1_E1_84_80_E1_85_AA_E1_84.pdf",
+      "size_bytes": 11543461,
+      "telegram_date": "2026-12-25T07:02:53+00:00",
+      "title": "수학 시발점 미적분1 워크북",
+      "year": "2028",
+      "instructor": "현우진",
+      "subject": "수학",
+      "thumbnail": "thumbnails/359.png",
+      "sha256": "28992f23e38448eb5b82c73acb2ec0ac790ecbd753caf57172b0f9f8b452676f"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
