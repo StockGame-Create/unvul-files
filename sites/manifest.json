@@ -2563,6 +2563,20 @@
       "sha256": "df5cbcc2a6ae4d6ad2dc65e820ae5a904487da384a1a53584e28597183a020a1"
     },
     {
+      "message_id": 273,
+      "filename": "2028 배기범 기범적 출제N Vol.1 (2).pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/273_2028.N.Vol.1.2.pdf",
+      "size_bytes": 616265491,
+      "telegram_date": "2026-12-23T12:46:22+00:00",
+      "title": "과학 2028 배기범 기범적 출제",
+      "year": "2028",
+      "instructor": "배기범",
+      "subject": "과학",
+      "thumbnail": "thumbnails/273.png",
+      "sha256": "e6b850a81b818824d651edc14a863dcd82ef87b69ded5e09168ce545a4ab815e"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
