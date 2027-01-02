@@ -2549,6 +2549,20 @@
       "sha256": "32ac2831eff264bcbcb9898aee6eb4f55248deeca229131e942806a886d09537"
     },
     {
+      "message_id": 274,
+      "filename": "2028 이다지 통합사회 한 장.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/274_2028.pdf",
+      "size_bytes": 3636076,
+      "telegram_date": "2026-12-23T12:47:07+00:00",
+      "title": "사회 이다지 통합사회 한 장",
+      "year": "2028",
+      "instructor": "이다지",
+      "subject": "사회",
+      "thumbnail": "thumbnails/274.png",
+      "sha256": "df5cbcc2a6ae4d6ad2dc65e820ae5a904487da384a1a53584e28597183a020a1"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
