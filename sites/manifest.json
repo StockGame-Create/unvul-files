@@ -729,6 +729,20 @@
       "sha256": "0dd90e68f7046ad53472d739843893325b39642bc5deadc87c7e347f7a1ca695"
     },
     {
+      "message_id": 428,
+      "filename": "시발점 기하.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/428_.pdf",
+      "size_bytes": 220273205,
+      "telegram_date": "2026-12-27T06:29:57+00:00",
+      "title": "수학 시발점 기하",
+      "year": null,
+      "instructor": null,
+      "subject": "수학",
+      "thumbnail": "thumbnails/428.png",
+      "sha256": "3f0f71675cccaf562644dff8d46be728b15940c6eeb54e4c3193ad01d1f24a41"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
