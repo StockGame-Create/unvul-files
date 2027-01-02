@@ -561,6 +561,20 @@
       "sha256": "ec342f1fbd7407ea847fbd2d1fcc4c4511b068a1158b658fbf0937fdc2f9d011"
     },
     {
+      "message_id": 444,
+      "filename": "통사답지2.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/444_.2.pdf",
+      "size_bytes": 1044877,
+      "telegram_date": "2026-12-28T12:53:32+00:00",
+      "title": "사회 자이스토리 통합사회(1+2)",
+      "year": "2028",
+      "instructor": null,
+      "subject": "사회",
+      "thumbnail": "thumbnails/444.png",
+      "sha256": "554af1c858d6676543d1e942fcfa5bc1013ba8bc164b91ef58731f7a911de18c"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
