@@ -239,6 +239,20 @@
       "sha256": "d3d343d6ccb0407453819909a12d21ef40bad93911f70ee30aa2d79c6e99c9fc"
     },
     {
+      "message_id": 478,
+      "filename": "2028 션티 kisstart.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/478_2028.kisstart.pdf",
+      "size_bytes": 77483120,
+      "telegram_date": "2027-01-01T09:46:58+00:00",
+      "title": "영어 KISSTART",
+      "year": "2028",
+      "instructor": "션티",
+      "subject": "영어",
+      "thumbnail": "thumbnails/478.png",
+      "sha256": "34358a822d1d541dbe47e15afd190d188628fa1a3bf5c116bbff9006bff58697"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
