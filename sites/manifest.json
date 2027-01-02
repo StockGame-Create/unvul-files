@@ -183,6 +183,20 @@
       "sha256": "4cfc7df1173c158abe5b3d66d0c6eb52d26bbefdb49379df4a534dbd5f99aaf4"
     },
     {
+      "message_id": 514,
+      "filename": "크로스아웃_통과1이과반_1.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/514_._.1._1.pdf",
+      "size_bytes": 157544341,
+      "telegram_date": "2027-01-02T13:01:46+00:00",
+      "title": "과학 CROSS OUT(크로스아웃) 통합과학1",
+      "year": "2028",
+      "instructor": "정석준",
+      "subject": "과학",
+      "thumbnail": "thumbnails/514.png",
+      "sha256": "29275d03904a43b0415fb396a2f18233c57dc108dab60b767f28558c578f7f8b"
+    },
+    {
       "message_id": 503,
       "filename": "2028_뉴런_대수_빠른_정답.pdf",
       "stored_as": null,
