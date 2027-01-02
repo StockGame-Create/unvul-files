@@ -43,6 +43,20 @@
       "sha256": "6557e44f1fc1c0a08db92e27ba522a322966ac461ffb8eb7156f01616b8caada"
     },
     {
+      "message_id": 499,
+      "filename": "마더텅 수능기출문제집 대수(원본).pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/499_.pdf",
+      "size_bytes": 25424415,
+      "telegram_date": "2027-01-02T02:41:17+00:00",
+      "title": "수학 마더텅 수능 기출문제집 대수 (해설지포함)",
+      "year": "2028",
+      "instructor": null,
+      "subject": "수학",
+      "thumbnail": "thumbnails/499.png",
+      "sha256": "9e8cbcd8288d394a2d2c673d0a1bba3f427161fae2db7a4ceb3c2da52b81c916"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
