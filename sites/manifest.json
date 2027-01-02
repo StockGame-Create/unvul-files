@@ -169,6 +169,20 @@
       "sha256": "9d3dc15520b691f9d664679904ce309e7365baf9c701b6332f4834f864bd84ce"
     },
     {
+      "message_id": 486,
+      "filename": "2028학년도_수능_스타트_통합사회.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/486_2028._._._.pdf",
+      "size_bytes": 24879521,
+      "telegram_date": "2027-01-01T12:58:50+00:00",
+      "title": "사회 수능 스타트 통합사회",
+      "year": "2028",
+      "instructor": null,
+      "subject": "사회",
+      "thumbnail": "thumbnails/486.png",
+      "sha256": "4807e3fb4bcca483e52937327fa849c5e005a00ddcd8c343c8035844503edb61"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
