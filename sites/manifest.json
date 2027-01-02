@@ -43,6 +43,20 @@
       "sha256": "1448ba1e1d9564a9a8a4ad0dc89aa7b61d8d8d0c6b6e8a6f174c084a2020a0cf"
     },
     {
+      "message_id": 526,
+      "filename": "AOK FRAME 문학 엮어읽기.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/526_AOK.FRAME.pdf",
+      "size_bytes": 23928182,
+      "telegram_date": "2027-01-02T13:01:57+00:00",
+      "title": "국어 ALL OF KICE(올오카) 문학 본교재, 엮어읽기",
+      "year": "2028",
+      "instructor": "김승리",
+      "subject": "국어",
+      "thumbnail": "thumbnails/526.png",
+      "sha256": "f73215a423b2eaf1e37cf4fb7aac52b4eb6de05fd428ecd24915083180e298ab"
+    },
+    {
       "message_id": 503,
       "filename": "2028_뉴런_대수_빠른_정답.pdf",
       "stored_as": null,
