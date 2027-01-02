@@ -337,6 +337,20 @@
       "sha256": "789c54c224b720cd2c0eb8c3220254efd499a5547b4dd0af9d1e5575d930d0eb"
     },
     {
+      "message_id": 468,
+      "filename": "Notes_261231_005830.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/468_Notes_261231_005830.pdf",
+      "size_bytes": 12934940,
+      "telegram_date": "2027-01-01T09:44:20+00:00",
+      "title": "사회 ANCHOR POINT 통합사회1",
+      "year": "2028",
+      "instructor": null,
+      "subject": "사회",
+      "thumbnail": "thumbnails/468.png",
+      "sha256": "de70f88a36a600f815fbef55af051c6f7286ff005c042ccef451a1bfe2068abc"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
