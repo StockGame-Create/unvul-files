@@ -2339,6 +2339,20 @@
       "sha256": "5b6991e27a78ef8dbd060a0b5072d0f5d502a7c266cc9482c2a55272ad1d42ed"
     },
     {
+      "message_id": 294,
+      "filename": "한완수 대수 하 문제.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/294_.pdf",
+      "size_bytes": 29151728,
+      "telegram_date": "2026-12-24T12:37:08+00:00",
+      "title": "수학 한완수 대수, 미적분1 , 확률과 통계 하",
+      "year": "2028",
+      "instructor": null,
+      "subject": "수학",
+      "thumbnail": "thumbnails/294.png",
+      "sha256": "20db770570ad25aabef7bea9078ba50f07141e0b229a51e544c7a7aa96765692"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
