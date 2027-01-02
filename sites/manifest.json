@@ -687,6 +687,20 @@
       "sha256": "ec8936e76db97753be3353ff915af4b18d7c8f99aa553ac7abda117b9eb41189"
     },
     {
+      "message_id": 434,
+      "filename": "2028 뉴런 미적분1.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/434_2028.1.pdf",
+      "size_bytes": 8265193,
+      "telegram_date": "2026-12-28T12:53:31+00:00",
+      "title": "수학 뉴런, 시넵스 미적분1",
+      "year": "2028",
+      "instructor": "현우진",
+      "subject": "수학",
+      "thumbnail": "thumbnails/434.png",
+      "sha256": "e2abcd0e27ec61975e6489af754a3cedeb1b5d1009fc2d1d7b7dfd38f3d3b81c"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
