@@ -2045,6 +2045,20 @@
       "sha256": "c0ac1d7f6fbed76f070318b04c4a5f2d669cb0a04ee2ef61e902e0719518ba53"
     },
     {
+      "message_id": 325,
+      "filename": "2028_수능대비_기출리버스_미적분1_기출편_261212_101545.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/325_2028_._._.1_._261212_101545.pdf",
+      "size_bytes": 11147368,
+      "telegram_date": "2026-12-24T14:43:28+00:00",
+      "title": "수학 기출리버스 대수, 미적분1 기출편 / 변형편",
+      "year": "2028",
+      "instructor": null,
+      "subject": "수학",
+      "thumbnail": "thumbnails/325.png",
+      "sha256": "794c2ab92a074a6bffd6cccf9b86ee25816124bcb4ef0853397ac0d016460df4"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
