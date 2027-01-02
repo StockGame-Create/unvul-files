@@ -15,6 +15,20 @@
       "sha256": "f4ddb752ccef6b15da5597290b3b7e04eeeca09cec9a8d3d6adb5cff9b49fd16"
     },
     {
+      "message_id": 502,
+      "filename": "2028 SYNAPSE 대수.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/502_2028.SYNAPSE.pdf",
+      "size_bytes": 8275033,
+      "telegram_date": "2027-01-02T02:41:17+00:00",
+      "title": "수학 뉴런, 시냅스 대수",
+      "year": "2028",
+      "instructor": "현우진",
+      "subject": "수학",
+      "thumbnail": "thumbnails/502.png",
+      "sha256": "85d0fd9de351b80a0ba827e4815cabd2c44d4395c3e6cc1c41a1b4956f3ea856"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
