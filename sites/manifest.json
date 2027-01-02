@@ -2619,6 +2619,20 @@
       "sha256": "f116bf9862987b7202f46638de26756c5ac8728343b03bfaea9459e32a77c0a2"
     },
     {
+      "message_id": 269,
+      "filename": "AOK-ORIGIN.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/269_AOK-ORIGIN.pdf",
+      "size_bytes": 96447923,
+      "telegram_date": "2026-12-23T12:45:24+00:00",
+      "title": "국어 AOK ORIGIN",
+      "year": "2028",
+      "instructor": "김승리",
+      "subject": "국어",
+      "thumbnail": "thumbnails/269.png",
+      "sha256": "91553f32e8c31e469c1232ac2984d1cf197d31f3cbcc7b81a328fb15640839f1"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
