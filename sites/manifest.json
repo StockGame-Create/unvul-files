@@ -547,6 +547,20 @@
       "sha256": "4e44d6d484d5b8dfbd854c2cd44def2ae3972734819d4b3007acad5f6b188343"
     },
     {
+      "message_id": 446,
+      "filename": "김현우_02주차_예비_프린트.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/446_._02._._.pdf",
+      "size_bytes": 1043529,
+      "telegram_date": "2026-12-28T15:51:09+00:00",
+      "title": "수학 김현우 스탠다드 2주차 예비과제",
+      "year": "2028",
+      "instructor": "김현우",
+      "subject": "수학",
+      "thumbnail": "thumbnails/446.png",
+      "sha256": "ec342f1fbd7407ea847fbd2d1fcc4c4511b068a1158b658fbf0937fdc2f9d011"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
