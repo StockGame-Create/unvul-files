@@ -1037,6 +1037,20 @@
       "sha256": "a782d620c0669fa9ce23202727b3dd7515482ae7f4a64df28b952ba0772a3d1a"
     },
     {
+      "message_id": 390,
+      "filename": "어삼쉬사 대수 (22개정) - 문제.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/390_.22.-.pdf",
+      "size_bytes": 25144038,
+      "telegram_date": "2026-12-26T01:14:03+00:00",
+      "title": "수학 어삼쉬사 대수",
+      "year": "2028",
+      "instructor": null,
+      "subject": "수학",
+      "thumbnail": "thumbnails/390.png",
+      "sha256": "9b5cfe4334a1b49cf29eded08835a8d9696dfb844890ab58ca737b7ec2429461"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
