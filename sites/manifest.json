@@ -2115,6 +2115,20 @@
       "sha256": "795a49297444aef6ab5814544a27180bd875b0a4176ab13a72c4e7974fa455b3"
     },
     {
+      "message_id": 318,
+      "filename": "2028 혼자서 때려잡기 대수.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/318_2028.pdf",
+      "size_bytes": 43972694,
+      "telegram_date": "2026-12-24T14:43:21+00:00",
+      "title": "수학 개념때려잡기 대수, 확률과 통계, 미적분1 / 혼자서때려잡기 대수, 확률과 통계, 미적분1",
+      "year": "2028",
+      "instructor": "정승제",
+      "subject": "수학",
+      "thumbnail": "thumbnails/318.png",
+      "sha256": "40425b5c76e86d6deda4d8e13f12c19dd3a25165ebce47cbfd2cffadd7eb82fa"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
