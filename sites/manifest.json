@@ -939,6 +939,20 @@
       "sha256": "48654fb9062438c685a2784d6b6e06862f6f19f846f6cea5bb5ea8d949793ff6"
     },
     {
+      "message_id": 399,
+      "filename": "v올인원.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/399_v.pdf",
+      "size_bytes": 56719870,
+      "telegram_date": "2026-12-26T09:09:08+00:00",
+      "title": "영어 V 올인원",
+      "year": "2028",
+      "instructor": "김지영",
+      "subject": "영어",
+      "thumbnail": "thumbnails/399.png",
+      "sha256": "10630ac99d8065834e2c1214efe1d71f0673609a8d30c973fb5b7718d0f6e2da"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
