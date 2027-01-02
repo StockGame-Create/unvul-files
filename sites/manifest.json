@@ -127,6 +127,20 @@
       "sha256": "c38e563508c6686c9f3a057931072dd802e33021cb59fee16cdaf35631770b15"
     },
     {
+      "message_id": 492,
+      "filename": "TalkFile_2028_한완기_확률과통계.pdf",
+      "stored_as": null,
+      "download_url": "https://github.com/StockGame-Create/unvul-files/releases/download/large-files-14/492_TalkFile_2028_._.pdf",
+      "size_bytes": 15436423,
+      "telegram_date": "2027-01-01T12:58:51+00:00",
+      "title": "수학 한완기 대수, 미적분1, 확률과 통계 (해설X)",
+      "year": "2028",
+      "instructor": null,
+      "subject": "수학",
+      "thumbnail": "thumbnails/492.png",
+      "sha256": "8f43c28af748f47ecd1fa9e5b3fa71d67810525de46f67abdb8d01ed74502b11"
+    },
+    {
       "message_id": 26644,
       "filename": "2027 지푸라기.pdf",
       "stored_as": null,
